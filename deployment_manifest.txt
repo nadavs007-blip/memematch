@@ -1,0 +1,10 @@
+MemeMatch Deployment Files
+==========================
+
+image_dhashes.txt - 0.09 MB
+image_embeddings.npy - 11.37 MB
+image_indices.npy - 0.04 MB
+image_phashes.txt - 0.09 MB
+image_whashes.txt - 0.09 MB
+layout_features.csv - 0.17 MB
+meme_metadata.csv - 1.82 MB
