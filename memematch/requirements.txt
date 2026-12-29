@@ -1,9 +1,0 @@
-gradio
-datasets
-transformers
-torch
-pillow
-imagehash
-numpy
-pandas
-scikit-learn
